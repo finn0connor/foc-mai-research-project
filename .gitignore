@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+lightning_logs/
+outputs/
+
+# Data stays out of the repo; saved test-year forecasts are kept
+*.parquet
+*.csv
+!results/*.parquet
+
+# Work-only files: never commit
+/database/
+/private/
